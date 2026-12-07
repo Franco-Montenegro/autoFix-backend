@@ -18,3 +18,5 @@ services:
       - "${KEYCLOAK_PORT:-8080}:8080"
     volumes:
       - ./realm-autofix.json:/opt/keycloak/data/import/realm-autofix.json:ro
+      # Tema de login con la identidad visual de AutoFix (Evaluación 3)
+      - ./themes/autofix:/opt/keycloak/themes/autofix:ro

@@ -1,0 +1,125 @@
+/* Identidad visual de AutoFix para el login de Keycloak (mismos colores y tipografía que el frontend). */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --af-navy: #0b1426;
+  --af-navy-light: #16223a;
+  --af-blue: #2563eb;
+  --af-blue-dark: #1d4ed8;
+  --af-orange: #f97316;
+  --af-border: #e3e8f0;
+  --af-text: #0f172a;
+  --af-text-secondary: #5b6478;
+  --pf-v5-global--FontFamily--text: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+  --pf-v5-global--FontFamily--heading: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+  --pf-v5-global--primary-color--100: var(--af-blue);
+  --pf-v5-global--primary-color--200: var(--af-blue-dark);
+  --pf-v5-global--link--Color: var(--af-blue);
+  --pf-v5-global--link--Color--hover: var(--af-blue-dark);
+}
+
+html.login-pf,
+body#keycloak-bg {
+  background: radial-gradient(1200px 600px at 15% 10%, rgba(249, 115, 22, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 90% 90%, rgba(37, 99, 235, 0.25), transparent 60%),
+    linear-gradient(160deg, var(--af-navy) 0%, var(--af-navy-light) 100%) !important;
+  min-height: 100vh;
+  font-family: var(--pf-v5-global--FontFamily--text);
+}
+
+.pf-v5-c-login__container {
+  max-width: 460px;
+}
+
+/* Encabezado con el logo y el nombre del sistema */
+#kc-header-wrapper {
+  color: #fff;
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#kc-header-wrapper::before {
+  content: '';
+  width: 64px;
+  height: 64px;
+  background: url('../img/logo.svg') center / contain no-repeat;
+  filter: drop-shadow(0 12px 24px rgba(249, 115, 22, 0.35));
+}
+
+#kc-header-wrapper .af-tagline {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0;
+}
+
+/* Tarjeta del formulario */
+.pf-v5-c-login__main {
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 64px -16px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+
+.pf-v5-c-login__main-header {
+  padding-top: 32px;
+}
+
+#kc-page-title {
+  font-weight: 800;
+  color: var(--af-text);
+  letter-spacing: -0.01em;
+}
+
+.pf-v5-c-form__label-text {
+  font-weight: 600;
+  color: var(--af-text);
+}
+
+/* Campos con el mismo estilo que el frontend */
+.pf-v5-c-form-control {
+  border-radius: 10px !important;
+  --pf-v5-c-form-control--before--BorderColor: #d5dce7;
+  --pf-v5-c-form-control--after--BorderColor: transparent;
+  --pf-v5-c-form-control--hover--after--BorderBottomColor: transparent;
+  --pf-v5-c-form-control--focus--after--BorderBottomColor: transparent;
+  min-height: 44px;
+}
+
+.pf-v5-c-form-control:focus-within {
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+  --pf-v5-c-form-control--before--BorderColor: var(--af-blue);
+}
+
+.pf-v5-c-input-group .pf-v5-c-button.pf-m-control {
+  border-radius: 0 10px 10px 0;
+}
+
+.pf-v5-c-input-group__item.pf-m-fill .pf-v5-c-form-control {
+  border-radius: 10px 0 0 10px !important;
+}
+
+/* Botón principal */
+.pf-v5-c-button.pf-m-primary {
+  border-radius: 10px;
+  min-height: 46px;
+  font-weight: 700;
+  background-image: linear-gradient(135deg, var(--af-blue) 0%, var(--af-blue-dark) 100%);
+  box-shadow: 0 6px 16px -6px rgba(37, 99, 235, 0.6);
+}
+
+.pf-v5-c-button.pf-m-primary:hover {
+  box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.7);
+}
+
+/* Mensajes de error */
+.pf-v5-c-alert {
+  border-radius: 12px;
+}

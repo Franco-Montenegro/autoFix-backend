@@ -1,6 +1,11 @@
 {
   "realm": "autofix",
   "displayName": "AutoFix",
+  "displayNameHtml": "AutoFix<span class=\"af-tagline\">Gestión de reparaciones</span>",
+  "loginTheme": "autofix",
+  "internationalizationEnabled": true,
+  "supportedLocales": ["es"],
+  "defaultLocale": "es",
   "enabled": true,
   "sslRequired": "external",
   "registrationAllowed": false,

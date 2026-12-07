@@ -41,3 +41,7 @@ keycloak/.env
 # Despliegue: valores reales de las variables (ver deploy/.env.example) y carpeta de certificados local
 deploy/.env
 deploy/letsencrypt/
+
+# SonarQube (análisis local)
+.sonar/
+.scannerwork/
